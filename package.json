@@ -1,0 +1,50 @@
+{
+  "name": "dsh-graphic-hub",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "平面设计工作台：海报/传单/社媒/画册/名片版式 spec、SVG/HTML/PNG 渲染与印前预检。",
+  "exports": {
+    ".": "./index.js",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "lib/graphic.js",
+    "lib/skill.js",
+    "tests/*.mjs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "author": {
+    "name": "coreyleung"
+  },
+  "keywords": [
+    "dsh",
+    "design",
+    "print",
+    "poster"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coreyleung-art/dsh-graphic-hub.git"
+  },
+  "homepage": "https://github.com/coreyleung-art/dsh-graphic-hub#readme",
+  "bugs": {
+    "url": "https://github.com/coreyleung-art/dsh-graphic-hub/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.5 <0.3.0",
+    "node": ">=20"
+  }
+}

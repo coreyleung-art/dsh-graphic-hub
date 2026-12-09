@@ -1,0 +1,6 @@
+# Graphic Hub bundle patch.
+# Host-only Graphic Studio: format planning, SVG/HTML/PNG generation and preflight.
+- insert:
+    - id: graphic-hub
+      name: 'dsh-graphic-hub'
+      config: {}
